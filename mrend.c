@@ -5,7 +5,7 @@
 #include "thirdparty/stb_hexwave.h"
 #include "thirdparty/wav.h"
 
-#define FREQUENCY   1000.0
+#define FREQUENCY   4000.0
 #define SAMPLE_RATE 44100.0
 #define NUM_SAMPLES 44100
 #define CHANNELS    1
